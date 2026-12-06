@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Exercise1_RazorPages/">
+    <Project Path="Exercise1_RazorPages/SchoolAppCoreRazor/SchoolAppCoreRazor.csproj" />
+  </Folder>
+  <Folder Name="/Exercise2_MVC/">
+    <Project Path="Exercise2_MVC/SchoolAppCoreMVC/SchoolAppCoreMVC.csproj" />
+  </Folder>
+</Solution>
